@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>EvoLoL — compare suas partidas de LoL com o alto elo</title>
+<meta name="description" content="EvoLoL é um app gratuito para Windows que analisa suas partidas de League of Legends e compara com o alto elo: fundamentos, tier list, counters, builds, runas e pathing da jungle.">
+<link rel="icon" href="favicon.ico">
+<style>
+  :root { --bg: #0d0e11; --s1: #15171c; --s2: #1c1f26; --line: #2a2e38; --t1: #f2f4f8; --t2: #a6adbb; --blue: #2f8cff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--t1); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--blue); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; color: var(--t1); text-decoration: none; }
+  .logo img { width: 36px; height: 36px; }
+  .logo b { color: var(--blue); }
+  nav a { color: var(--t2); text-decoration: none; margin-left: 20px; font-size: 15px; }
+  nav a:hover { color: var(--t1); }
+  .hero { padding: 56px 0 40px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+  .hero h1 { font-size: 44px; line-height: 1.15; margin: 0 0 16px; }
+  .hero p { color: var(--t2); font-size: 18px; margin: 0 0 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; background: var(--blue); color: #fff; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 12px; font-size: 17px; }
+  .btn.alt { background: var(--s2); border: 1px solid var(--line); color: var(--t1); font-weight: 600; }
+  .note { color: var(--t2); font-size: 13.5px; margin-top: 12px; }
+  .shot { width: 100%; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 20px 60px #0008; display: block; }
+  section { padding: 44px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 30px; margin: 0 0 8px; }
+  .sub { color: var(--t2); margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: var(--s1); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .card p { margin: 0; color: var(--t2); font-size: 15px; }
+  .feature { display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px; align-items: center; margin: 34px 0; }
+  .feature.rev { grid-template-columns: 1.4fr 1fr; }
+  .feature.rev .txt { order: 2; }
+  .feature h3 { font-size: 24px; margin: 0 0 10px; }
+  .feature p { color: var(--t2); margin: 0; }
+  ol.steps { padding-left: 22px; display: grid; gap: 10px; color: var(--t2); }
+  ol.steps b { color: var(--t1); }
+  footer { border-top: 1px solid var(--line); padding: 30px 0 50px; color: var(--t2); font-size: 13.5px; }
+  footer p { margin: 6px 0; }
+  .en { background: var(--s1); border: 1px solid var(--line); border-radius: 14px; padding: 22px; color: var(--t2); font-size: 15px; }
+  .en h3 { color: var(--t1); margin-top: 0; }
+  @media (max-width: 860px) { .hero, .feature, .feature.rev { grid-template-columns: 1fr; } .feature.rev .txt { order: 0; } .grid { grid-template-columns: 1fr; } .hero h1 { font-size: 34px; } nav { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="./"><img src="img/evolol.png" alt=""><span>Evo<b>LoL</b></span></a>
+    <nav><a href="#recursos">Recursos</a><a href="#baixar">Baixar</a><a href="privacidade.html">Privacidade</a><a href="#english">English</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Descubra onde você está perdendo PDL.</h1>
+      <p>O EvoLoL analisa as suas partidas de League of Legends e compara com o alto elo. Você vê o que melhorar em cada jogo, em quais fundamentos está abaixo do seu elo e como jogar cada confronto.</p>
+      <a class="btn" href="https://github.com/AlexanderSBL/EvoLoL/releases/latest">⬇ Baixar grátis para Windows</a>
+      <p class="note">Gratuito, sem anúncios. Atualiza sozinho quando sai versão nova.</p>
+    </div>
+    <img class="shot" src="img/tierlist.jpg" alt="Tela da Tier List do EvoLoL">
+  </div>
+
+  <section id="recursos">
+    <h2>O que o EvoLoL faz</h2>
+    <p class="sub">Tudo calculado com partidas ranqueadas reais, filtrando por elo, região e patch (o atual e os 3 anteriores).</p>
+    <div class="grid">
+      <div class="card"><h3>📋 Análise de cada partida</h3><p>O que dava para melhorar numa vitória e o que faltou para ganhar numa derrota.</p></div>
+      <div class="card"><h3>📈 Fundamentos</h3><p>CS, ouro e XP contra o oponente, mortes, visão e participação em abates, comparados com cada elo do Ferro ao Desafiante.</p></div>
+      <div class="card"><h3>🏆 Tier List do patch</h3><p>Tiers de S+ a D por rota, com vitórias, escolha, banimento e os counters mais usados.</p></div>
+      <div class="card"><h3>⚔️ Counters</h3><p>Quem ganha de cada campeão, de quem ele ganha, quem ganha a rota e como jogar o confronto.</p></div>
+      <div class="card"><h3>🛡️ Builds e runas</h3><p>As builds item por item e as páginas de runas mais usadas no alto elo.</p></div>
+      <div class="card"><h3>🌲 Pathing da jungle</h3><p>Por onde os caçadores do alto elo começam, a ordem das skills, o tempo de cada nível e o 1º gank.</p></div>
+    </div>
+
+    <div class="feature">
+      <div class="txt"><h3>Counters na hora da partida</h3><p>Todos os campeões em ordem alfabética, com busca rápida. No topo, atalhos para os campeões que você mais joga e para quem você perdeu ultimamente.</p></div>
+      <img class="shot" src="img/counter_ahri.jpg" alt="Tela de counters de um campeão">
+    </div>
+    <div class="feature rev">
+      <div class="txt"><h3>Guia completo de cada campeão</h3><p>Páginas de runas inteiras, builds item por item, núcleos de build e itens situacionais, sempre com a taxa de vitória exata.</p></div>
+      <img class="shot" src="img/guia.jpg" alt="Guia de campeão com runas">
+    </div>
+    <div class="feature">
+      <div class="txt"><h3>Pathing da jungle</h3><p>Os números de milhares de partidas do alto elo: campo inicial, rotas, ordem das skills e quando cada nível chega. E um atalho para ver a execução em vídeo.</p></div>
+      <img class="shot" src="img/jungle.jpg" alt="Pathing da jungle">
+    </div>
+  </section>
+
+  <section id="baixar">
+    <h2>Como instalar</h2>
+    <ol class="steps">
+      <li>Clique em <a href="https://github.com/AlexanderSBL/EvoLoL/releases/latest"><b>Baixar</b></a> e, em “Assets”, baixe o arquivo <b>EvoLoL-Instalador.exe</b>.</li>
+      <li>Abra o arquivo. Se o Windows mostrar o aviso azul, clique em <b>“Mais informações”</b> e depois em <b>“Executar assim mesmo”</b>. Ele aparece porque o instalador não tem assinatura paga.</li>
+      <li>Abra o EvoLoL e entre com o seu <b>Riot ID</b> (ex.: Nome#BR1).</li>
+      <li>Tier List, campeões, counters e builds funcionam na hora. Para analisar as <b>suas</b> partidas, siga o passo a passo da chave da Riot em <b>Configurações</b>.</li>
+    </ol>
+    <p><a class="btn" href="https://github.com/AlexanderSBL/EvoLoL/releases/latest">⬇ Baixar o EvoLoL</a> &nbsp; <a class="btn alt" href="privacidade.html">Política de privacidade</a></p>
+  </section>
+
+  <section id="english">
+    <div class="en">
+      <h3>About EvoLoL (for Riot Games reviewers)</h3>
+      <p>EvoLoL is a free Windows desktop app (in Portuguese) that helps League of Legends players improve by comparing their own ranked matches with high-elo benchmarks. It shows per-game reviews, fundamentals compared with every tier, a patch tier list, counters and matchups, builds, runes and jungle pathing statistics. Benchmarks are aggregated statistics from public ranked matches; no individual player is ranked, exposed or de-anonymized, and hidden MMR is never shown.</p>
+      <p>The Riot API key is never shipped inside the app: requests from players without their own key go through a small server-side proxy that holds the key as a secret, allows only the needed endpoints (ACCOUNT-V1, LEAGUE-V4, MATCH-V5, CHAMPION-MASTERY-V4), rate-limits each user and caches matches. The app is free, has no ads and does not use Riot logos. Source of releases: <a href="https://github.com/AlexanderSBL/EvoLoL">github.com/AlexanderSBL/EvoLoL</a>. Privacy policy: <a href="privacidade.html#en">privacidade.html</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>EvoLoL</b> · <a href="privacidade.html">Privacidade</a> · <a href="https://github.com/AlexanderSBL/EvoLoL">GitHub</a> · Dúvidas, bugs e ideias: botão “Sugestões e problemas” dentro do app.</p>
+    <p>O EvoLoL não é endossado pela Riot Games e não reflete as opiniões ou visões da Riot Games ou de qualquer pessoa oficialmente envolvida na produção ou gestão das propriedades da Riot Games. Riot Games e todas as propriedades associadas são marcas comerciais ou marcas registradas da Riot Games, Inc.</p>
+    <p>EvoLoL isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  </footer>
+</div>
+</body>
+</html>
